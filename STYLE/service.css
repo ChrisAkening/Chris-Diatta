@@ -1,0 +1,147 @@
+body{
+    margin: 0;
+    padding: 0;
+    
+}
+.logo img{
+    width: 120px;
+    height: 120px;
+    border-radius: 50%;
+}
+header{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 28%;
+    background-color: black;
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    z-index: 100;
+}
+.navbar ul{
+    display: flex;
+    list-style: none;
+    gap: 20px;
+}
+li .link{
+    text-decoration: none;
+    font-size: 20px;
+    background-color: red;
+    color: black;
+    border-radius: 10px;
+    padding: 5px;
+}
+li .link:hover{
+    background-color: black;
+    color: gold;
+}
+section h1{
+    font-size: 50px;
+    text-decoration: underline;
+    text-align: center;
+}
+.vente{
+    border: 3px solid red;
+    padding: 5px;
+    border-radius: 5px;
+    background-color: darkorange;
+}
+.vente img{
+    width: 250px;
+    height: 250px;
+}
+.service{
+    display: flex;
+    justify-content: center;
+    text-align: center;
+    gap: 20px;
+}
+.servir{
+    font-size: 30px;
+    text-decoration: underline;
+    text-align: center;
+}
+.ventim img{
+    width: 300px;
+    height: 300px;
+    border-radius: 5px;
+    border: 3px  solid;
+}
+.buy{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 25px;
+}
+.textvent{
+    font-size: 15px;
+    line-height: 25px;
+    border: 3px red solid;
+    border-radius: 5px;
+    background-color: darkorange;
+    padding: 5px;
+}
+.finals img{
+    width: 200px;
+    height: 200px;
+}
+.lasts{
+display: flex;
+justify-content: center;
+align-items: start;
+gap: 10px;
+}
+.info{
+    
+}
+.finsi{
+    text-decoration: none;
+    color:white;
+    
+}
+.horaire img{
+    width: 20px;
+height: 20px;
+}
+.horaire{
+     display: flex;
+    align-items: center;
+     margin-top: 10px;
+     gap: 10px;
+}
+ul{
+    list-style: none;
+}
+
+        .paiement img{
+        width: 50px;
+        height: 50px;
+      }
+      .inscription{
+        color:white;
+        background-color: black;
+        padding: 5px;
+        border-radius: 5px;
+        margin-left: 35px;
+        border:3px white solid;
+      }
+      .inscription a{
+        text-decoration: none;
+        color: white;
+      }
+      .res{
+        background-color: white;
+        padding: 5px;
+        border-radius: 5px;
+      }
+      .res img{
+        width: 50px;
+        height: 50px;
+      }
+      footer{
+        color: white;
+        background-color: black;
+        margin-top: 50px;
+      }

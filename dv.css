@@ -1,0 +1,19 @@
+table{
+    border-style: dashed;
+    border-color: black;
+    border-width: 2px;
+}
+th{
+     border-style: dashed;
+    border-color: black;
+    border-width: 2px;
+    background-color: rgb(221, 214, 204);
+}
+tr{ border-style: dashed;
+    border-color: black;
+border-width: 2px;
+}
+td{ border-style: dashed;
+    border-color: black;
+border-width: 2px;
+}

@@ -1,0 +1,7 @@
+p{
+    color: red;
+    font-size:  25px;/*Change la taille*/
+    background-color: grey;/*Change la couleur de fond*/
+    font-family: 'Times New Roman';
+    text-align: center;/*Centrer le texte */
+}

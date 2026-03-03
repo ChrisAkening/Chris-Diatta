@@ -1,0 +1,80 @@
+body{
+    margin: 0;
+    padding: 0;
+    font-family: 'Times New Roman', Times, serif;
+}
+.logo img{
+    width: 150px;
+    height: 150px;
+    border-radius: 50%;
+}
+header{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 30%;
+    margin-top: 20px;
+}
+ul{
+    display: flex;
+    gap: 20px;
+    list-style: none;
+}
+li a{
+    text-decoration: none;
+    font-size: 20px;
+    color: black;
+    background-color:gold;
+    border-radius: 10px;
+    padding: 5px;
+}
+li a:hover{
+    background-color: black;
+    color: gold;
+}
+.container img{
+    width: 200px;
+    height: 200px;
+    border-radius: 10px;
+}
+.container{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 10%;
+}
+section h1{
+    text-align: center;
+    text-decoration: underline;
+}
+.container p{
+    font-size: 18px
+}
+.item{
+    display: flex;
+    margin-bottom: 10px;
+}
+.max{
+    width: 200px;
+    background-color:grey ;
+    height: 20px;
+    border-radius: 10px;
+}
+.valeur{
+    width: 95%;
+    height: 20px;
+    background-color: red;
+    border-radius: 10px;
+}
+.valeur1{
+    width: 60%;
+    height: 20px;
+    background-color:blue;
+    border-radius: 10px;
+    }
+    .valeur2{
+    width: 70%;
+    height: 20px;
+    background-color: aqua;
+    border-radius: 10px;
+    }

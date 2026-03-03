@@ -1,0 +1,10 @@
+body{
+    
+}
+.parent{
+    justify-content: center;
+    
+
+    .enfant{
+        margin-top: 20px;
+    }

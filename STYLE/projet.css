@@ -1,0 +1,331 @@
+body{
+    margin: 0;
+    padding: 0;
+    font-family: 'Times New Roman', Times, serif;
+    
+}
+.logo img{
+    width: 120px;
+    height: 120px;
+    border-radius: 50%;
+}
+header{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 28%;
+    background-color: black;
+     position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    z-index: 100;
+}
+.barre{
+background-image:url(../Medias/fond.jpg);
+  background-repeat: no-repeat;
+  background-position: center;
+  background-attachment: fixed;
+  background-size: cover;
+  height: 100%;
+  margin-top: 123px;
+  }
+.nav{
+    display: flex;
+    list-style: none;
+    gap: 20px;
+}
+li .lien{
+    text-decoration: none;
+    font-size: 20px;
+    background-color: red;
+    color: black;
+    border-radius: 10px;
+    padding: 5px;
+}
+li .lien:hover{
+    background-color: black;
+    color: gold;
+}
+.text{
+    color: white;
+    text-align: left;
+}
+.text h1{
+    font-size: 50px;
+    margin-bottom: 50px;
+}
+.text .first{
+    margin-left: 110px;
+}
+.text .second{
+    margin-left: 50px;
+}
+.text .third{
+    margin-left: 175px;
+    font-size: 25px;
+    font-weight: bold;
+}
+.text .four{
+    margin-left: 260px;
+    font-size: 25px;
+    font-weight: bold;
+}
+.text a{
+    text-decoration: none;
+    color: white;
+    background-color: red;
+    padding: 5px;
+    border-radius: 5px;
+    border: 2px white solid;
+    margin-left: 260px;
+}
+.passion {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: white;
+    font-weight: bold;
+}
+.passion img{
+    width: 40px;
+    height: 40px;
+}
+.final{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+}
+.expert{
+    border: 3px white solid;
+    background-color: red;
+    padding: 10px;
+    border-radius: 5px;
+    color: white;
+}
+.choix{
+    text-align: center;
+    font-size: 40px;
+    font-weight: bold;
+    background-color: white;
+    width: 50%;
+    margin-left: 350px;
+    border-radius: 10px;
+}
+.choix .choix1{
+    color: red;
+}
+.choice1 img{
+    width: 50px;
+    height: 50px;
+    text-align: center;
+    margin-left: 30px;
+     }
+     .choice1{
+        border: 3px white solid;
+        background-color: red;
+        padding: 10px;
+        border-radius: 5px;
+        color: white;
+     }
+.choice{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+}
+.car{
+    
+    background-color: white;
+    width: 20%;
+    margin-left: 500px;
+    padding: 10px;
+    border-radius: 5px;
+    
+}
+.car1 img{
+    width: 300px;
+    height: 250px;
+}
+.car1{
+    border: 3px black solid;
+    padding: 3px;
+    background-color: black;
+    color: white;
+    border-radius: 10px;
+}
+.cars{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 15px;
+}
+.car1 p{
+    text-align: center;
+}
+ .car1 button{
+    margin-left: 100px;
+    background-color: red;
+    border-radius: 5px;
+    font-weight: bold;
+}
+.car1 button:hover{
+    cursor: pointer;
+
+}
+.serv{
+    text-align: center;
+    background-color: white;
+    width: 15%;
+    margin-left: 550px;
+    font-size: 40px;
+    border-radius: 10px;
+    padding: 5px;
+}
+.services{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+}
+.service{
+    border: 3px black solid;
+    padding: 10px;
+    background-color: black;
+    color: white;
+    font-size: 40px;
+    border-radius: 10px;
+}
+.toutservice span a{
+text-decoration: none;
+font-size: 30px;
+background-color: black;
+color: white;
+padding: 10px;
+ border-radius:5px ;
+ margin-left: 570px;
+ }
+.tem{
+    text-align: center;
+    background-color: black;
+    color: red;
+    width: 20%;
+    padding: 5px;
+    border-radius: 5px;
+    margin-left: 500px;
+}
+.cli1{
+    background-color: white;
+    text-align: center;
+    border-radius: 5px;
+}
+.text1{
+    background-color: red;
+    border: 2px white solid;
+    border-radius: 5px;
+    padding: 5px;
+    color: white;
+}
+.t1 img{
+    width: 200px;
+    height: 200px;
+    border-radius: 50%;
+}
+.temoin{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 200px;  
+}
+.last{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 15px;
+}
+.star img{
+    width: 70px;
+    height: 70px;
+}
+.star{
+    display: flex;
+    align-items: center;
+}
+.last1{
+    background-color: red;
+    padding:5px;
+    color: white;
+    border: 2px white solid;
+    border-radius: 5px;
+}
+.last1 p{
+    text-align: center;
+    font-size: 100px;
+    font-weight: bold;
+}
+.last1 span{
+    font-size: 30px;  
+}
+.finals img{
+    width: 200px;
+    height: 200px;
+}
+.lasts{
+display: flex;
+justify-content: center;
+align-items: start;
+gap: 10px;
+}
+.info{
+    
+}
+.finsi{
+    text-decoration: none;
+    color:white;
+    
+}
+.horaire img{
+    width: 20px;
+height: 20px;
+}
+.horaire{
+     display: flex;
+    align-items: center;
+     margin-top: 10px;
+     gap: 10px;
+}
+ul{
+    list-style: none;
+}
+
+        .paiement img{
+        width: 50px;
+        height: 50px;
+      }
+      .inscription{
+        color:white;
+        background-color: black;
+        padding: 5px;
+        border-radius: 5px;
+        margin-left: 35px;
+        border:3px white solid;
+      }
+      .inscription a{
+        text-decoration: none;
+        color: white;
+      }
+      .res{
+        background-color: white;
+        padding: 5px;
+        border-radius: 5px;
+      }
+      .res img{
+        width: 50px;
+        height: 50px;
+      }
+      footer{
+        color: white;
+        background-color: black;
+        margin-top: 10px;
+      }

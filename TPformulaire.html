@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="STYLE/tpForm.css">
+</head>
+<body style="background-color: black;">
+  <fieldset style="background-color: red;"> 
+    <h2><u>Formulaire d'inscription</u></h2>
+    <form action="">
+        <div>
+            <label for="nom">Nom</label>
+            <input type="text" name="" id="nom" placeholder="Veuillez saisir votre nom" required>
+        </div>
+        <br>
+          <div>
+            <label for="prenom">PRENOM</label>
+            <input type="text" name="" id="prenom" placeholder="Veuillez saisir votre prénom" required>
+        </div>
+        <br>
+         <div>
+            <label for="age">AGE</label>
+            <input type="number" name="" id="age" required>
+        </div>
+        <br>
+         <div>
+            <label for="email">ADRESSE EMAIL</label>
+            <input type="email" name="" id="email" placeholder="Saisir l'email" required>
+        </div>
+        <br>
+        <div>
+            <label for="genre">Genre:</label>
+            Masculin <input type="radio" name="sexe" id="" required>
+            Féminin <input type="radio" name="sexe" id="" required>
+        </div>
+        <br>
+         <div>
+            <label for="dateNaissance">DATE DE NAISSANCE</label>
+            <input type="date" name="" id="dateNaissance" required>
+        </div>
+        <br>
+        <div>
+            <label for="filiere">FILIERE</label>
+            <select name="" id="">
+                <option value="">Choix...</option>
+                <option value="">Génie logiciel</option>
+                <option value="">Réseaux informatiques</option>
+                <option value="">Cybersécurité</option>
+            </select>
+        </div>
+        <br>
+        <div>
+            <label for="motDePasse">MOT DE PASSE</label>
+            <input type="password" name="" id="motDePasse" required>
+        </div>
+        <br>
+        <div>
+            <label for="niveau">NIVEAU EN HTML</label>
+            0%<input type="range" name="" id="nivau" required>100%
+        </div>
+        <br>
+        <div>
+            <button style="background-color: green; color: white;" type="submit">ENVOYER</button>
+            <button style="background-color: red; color: white;" type="reset">ANNULER</button>
+        </div>
+    </form>
+</fieldset>
+</body>
+</html>
